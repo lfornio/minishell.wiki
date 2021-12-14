@@ -1,0 +1,1 @@
+https://www.opennet.ru/docs/RUS/zlp/004.html - окружение
